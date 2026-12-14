@@ -1,0 +1,17 @@
+.portrait {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--surface);
+  animation: portrait-arrive 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.portrait img {
+  object-fit: cover;
+  object-position: 66% center;
+}
+
+@keyframes portrait-arrive {
+  from { opacity: 0; transform: scale(0.97); }
+}

@@ -1,22 +1,18 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+
 export default function ContactCta() {
   return (
-    <section id="contact" className="contact-cta">
-      <div className="contact-orbit" aria-hidden="true" />
-      <div className="availability">
-        <span />
-        Open to internships & freelance projects
-      </div>
-      <Link href="/contact">
-        Contact me
-        <ArrowUpRight aria-hidden="true" />
-      </Link>
-      <div className="contact-cta-bottom">
-        <p>For internship and freelance inquiries.</p>
-        <a className="text-link" href="mailto:Jmirabuenos@gbox.ncf.edu.ph">
-          Email me <ArrowUpRight size={18} />
+    <section id="contact" className="cta container" aria-labelledby="cta-heading">
+      <p className="status">Open to internships & freelance projects</p>
+      <h2 id="cta-heading">Have a project or role in mind? Let’s talk.</h2>
+      <div className="hero-actions">
+        <a className="button button-primary" href="mailto:Jmirabuenos@gbox.ncf.edu.ph">
+          Email me <ArrowUpRight size={18} aria-hidden="true" />
         </a>
+        <Link className="button" href="/contact">
+          Contact page
+        </Link>
       </div>
     </section>
   );

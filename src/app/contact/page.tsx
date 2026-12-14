@@ -34,7 +34,7 @@ export default function ContactPage() {
     }
   }
   return (
-    <section className="inner-page section-wrap contact-page">
+    <section className="container">
       <header className="page-heading">
         <h1>Contact</h1>
         <p>
@@ -44,7 +44,7 @@ export default function ContactPage() {
       </header>
       <div className="contact-grid">
         <div>
-          <h2>Say hello.</h2>
+          <h2 className="sr-only">Email and social links</h2>
           <a className="email-link" href={`mailto:${email}`}>
             {email}
             <ArrowUpRight size={20} />
@@ -119,7 +119,7 @@ export default function ContactPage() {
             required
             maxLength={3000}
           />
-          <button className="submit-button" type="submit">
+          <button className="button button-primary" type="submit">
             Open email draft <ArrowUpRight size={19} />
           </button>
           <p className="form-note">
